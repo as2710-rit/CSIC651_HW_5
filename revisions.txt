@@ -1,0 +1,23 @@
+commit e2415893010c60308d8acf9e5d7ce0b55422b5bb
+Author: as2710-rit <321455776+as2710-rit@users.noreply.github.com>
+Date:   Fri Dec 4 18:53:16 2026 -0500
+
+    Added the Code documentation
+
+commit 44eb37ca0214a8b50f5265535e49ecc02248f81a
+Author: as2710-rit <321455776+as2710-rit@users.noreply.github.com>
+Date:   Fri Dec 4 18:52:00 2026 -0500
+
+    Added the report
+
+commit 28add48f3034a49abc8c2c887910701407b59f5b
+Author: as2710-rit <321455776+as2710-rit@users.noreply.github.com>
+Date:   Fri Dec 4 18:45:17 2026 -0500
+
+    Added the requirements and python code
+
+commit cf5b4c04ccdf16867a794731c8c457e63531b72b
+Author: as2710-rit <321455776+as2710-rit@users.noreply.github.com>
+Date:   Fri Dec 4 17:34:49 2026 -0500
+
+    Initializing commit
