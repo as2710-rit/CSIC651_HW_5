@@ -1,0 +1,2 @@
+# Mininet itself is installed from http://mininet.org/download/ (apt install mininet).
+# No other requirements are needed for the code to run.
