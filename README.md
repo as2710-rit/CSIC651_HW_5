@@ -60,9 +60,3 @@ mininet> rA route -n
 ```
 
 If a run is interrupted, clean up with `sudo mn -c`.
-
-## Rebuilding the documentation PDF
-
-```bash
-sphinx-build -b latex docs docs/_build/latex && make -C docs/_build/latex
-```
